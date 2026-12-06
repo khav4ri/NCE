@@ -209,3 +209,53 @@ button:focus-visible,a:focus-visible,input:focus-visible {outline:2px solid #526
 .four-intro h2 em{color:var(--accent-burgundy)}
 .four-intro .eyebrow{color:var(--accent-slate)}
 .collection .product-card:focus-within{outline-color:var(--accent-burgundy)}
+
+/* Essential Crew 01 storefront */
+.campaign-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  height: auto;
+  min-height: min(620px, 70svh);
+  max-height: none;
+  background: #f9f3eb;
+  color: #24211e;
+}
+.campaign-copy {
+  grid-area: 1 / 1;
+  width: 100%;
+  padding: clamp(32px, 5vw, 88px);
+}
+.campaign-copy h1 {
+  font-size: clamp(60px, 7vw, 110px);
+  text-shadow: none;
+}
+.campaign-copy .button {
+  background: #4f1c17;
+  color: #fffaf5;
+  min-width: 0;
+}
+.campaign-copy .button:hover { background: #67302a; }
+.hero-sock-link {
+  color: #4f1c17;
+  border-color: currentColor;
+}
+.campaign-image {
+  position: static;
+  grid-area: 1 / 2;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+}
+.product-image.crew-image { object-fit: contain; }
+.product-image-wrap, .detail-photo, .signature-stage { background: #f9f3eb; }
+.detail-photo > .crew-image { width: 100%; height: auto; }
+.cart-thumb.crew-image { width: 84px; height: 105px; flex-shrink: 0; }
+
+@media (max-width: 760px) {
+  .campaign-hero { grid-template-columns: 1fr; min-height: 0; }
+  .campaign-copy { padding: 48px 24px 12px; }
+  .campaign-copy h1 { font-size: clamp(57px, 12vw, 90px); }
+  .campaign-image { grid-area: 2 / 1; }
+  .campaign-copy .button { min-width: 0; }
+  .hero-actions { gap: 12px 20px; }
+}
